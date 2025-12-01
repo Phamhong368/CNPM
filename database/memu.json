@@ -1,0 +1,111 @@
+[
+    {
+        "category": "Cơm",
+        "items": [
+            {
+                "name": "Cơm gà xối mỡ",
+                "price": 45000
+            },
+            {
+                "name": "Cơm tấm sườn bì chả",
+                "price": 50000
+            },
+            {
+                "name": "Cơm chiên dương châu",
+                "price": 40000
+            },
+            {
+                "name": "Cơm bò lúc lắc",
+                "price": 55000
+            }
+        ]
+    },
+    {
+        "category": "Bún / Phở / Mì",
+        "items": [
+            {
+                "name": "Phở bò tái",
+                "price": 45000
+            },
+            {
+                "name": "Phở gà",
+                "price": 40000
+            },
+            {
+                "name": "Bún thịt nướng",
+                "price": 35000
+            },
+            {
+                "name": "Bún bò Huế",
+                "price": 48000
+            },
+            {
+                "name": "Bún riêu",
+                "price": 35000
+            },
+            {
+                "name": "Hủ tiếu Nam Vang",
+                "price": 42000
+            },
+            {
+                "name": "Mì xào bò",
+                "price": 45000
+            }
+        ]
+    },
+    {
+        "category": "Bánh mì",
+        "items": [
+            {
+                "name": "Bánh mì thịt",
+                "price": 20000
+            },
+            {
+                "name": "Bánh mì trứng",
+                "price": 15000
+            }
+        ]
+    },
+    {
+        "category": "Ăn vặt",
+        "items": [
+            {
+                "name": "Gỏi cuốn",
+                "price": 10000
+            },
+            {
+                "name": "Chả giò",
+                "price": 8000
+            },
+            {
+                "name": "Khoai tây chiên",
+                "price": 25000
+            },
+            {
+                "name": "Gà rán 1 miếng",
+                "price": 30000
+            }
+        ]
+    },
+    {
+        "category": "Đồ uống",
+        "items": [
+            {
+                "name": "Trà sữa trân châu",
+                "price": 30000
+            },
+            {
+                "name": "Nước cam",
+                "price": 25000
+            },
+            {
+                "name": "Cà phê sữa",
+                "price": 20000
+            },
+            {
+                "name": "Sinh tố bơ",
+                "price": 35000
+            }
+        ]
+    }
+]

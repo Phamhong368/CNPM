@@ -1,0 +1,52 @@
+[
+    {
+        "username": "anhtu01",
+        "password": "pass123",
+        "phone": "0981123456"
+    },
+    {
+        "username": "minhngoc02",
+        "password": "ngoc2024",
+        "phone": "0912345678"
+    },
+    {
+        "username": "hoangthai03",
+        "password": "thai999",
+        "phone": "0965123789"
+    },
+    {
+        "username": "kimanh04",
+        "password": "kimanh01",
+        "phone": "0903456678"
+    },
+    {
+        "username": "duchuy05",
+        "password": "huyvip",
+        "phone": "0977889900"
+    },
+    {
+        "username": "lananh06",
+        "password": "lananh22",
+        "phone": "0934578123"
+    },
+    {
+        "username": "nguyenphu07",
+        "password": "phu12345",
+        "phone": "0988765432"
+    },
+    {
+        "username": "thanhha08",
+        "password": "ha2025",
+        "phone": "0923456781"
+    },
+    {
+        "username": "tuananh09",
+        "password": "anhvippro",
+        "phone": "0945263781"
+    },
+    {
+        "username": "hoamai10",
+        "password": "hoa123",
+        "phone": "0919234567"
+    }
+]
